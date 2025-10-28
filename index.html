@@ -101,6 +101,231 @@
                 </div>
             </div>
 
+            <!-- Fase 2: El Corazón y Alma de la Marca -->
+            <div id="fase2" class="form-section">
+                <h2 class="text-3xl font-bold mb-6">Fase 2: El Corazón y Alma de la Marca</h2>
+                <p class="text-gray-600 mb-8 -mt-4">Explorando la personalidad y la historia que harán única a su marca.</p>
+
+                <div class="input-group">
+                    <label for="historia-origen" class="block text-lg mb-2">4. La Historia de Origen</label>
+                    <p class="text-sm text-gray-500 mb-2">Toda gran marca tiene una historia. ¿Cuál es la suya? ¿Qué inspiración (¡o frustración!) les llevó a crear este concepto?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Como pareja, amamos la pizza, pero no encontrábamos opciones gourmet de verdad. Decidimos crear el lugar al que nosotros mismos querríamos ir: ingredientes increíbles, ambiente cool y buena música."
+                    </p>
+                    <textarea id="historia-origen" name="historia-origen" rows="5" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="arquetipo-marca" class="block text-lg mb-2">5. Arquetipo de Marca</label>
+                    <p class="text-sm text-gray-500 mb-2">Si su marca fuera una persona, ¿cómo la describiría?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "El anfitrión amigable", "El artesano meticuloso", "El explorador culinario", "El amigo divertido".
+                    </p>
+                    <textarea id="arquetipo-marca" name="arquetipo-marca" rows="4" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="valores-fundamentales" class="block text-lg mb-2">6. Los Valores Fundamentales</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Cuáles son los 3-5 valores no negociables de la marca?</p>
+                     <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Calidad", "Transparencia", "Sostenibilidad", "Comunidad", "Sabor", "Servicio".
+                    </p>
+                    <textarea id="valores-fundamentales" name="valores-fundamentales" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label class="block text-lg mb-2">7. Tono de Voz</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Cómo se comunica la marca? Marque las opciones que apliquen y describa.</p>
+                    <!-- Opciones de Tono actualizadas -->
+                    <div class="space-y-2 mt-3">
+                        <div class="flex items-center"><input type="checkbox" id="tono-cercano" name="tono" value="Cercano y amigable" class="h-4 w-4 rounded"><label for="tono-cercano" class="ml-3">Cercano y amigable ("¡Hola! ¿listo para tu pedido?")</label></div>
+                        <div class="flex items-center"><input type="checkbox" id="tono-educativo" name="tono" value="Educativo y consciente" class="h-4 w-4 rounded"><label for="tono-educativo" class="ml-3">Educativo y consciente ("¿Sabías que nuestra masa...")</label></div>
+                        <div class="flex items-center"><input type="checkbox" id="tono-vibrante" name="tono" value="Energético y vibrante" class="h-4 w-4 rounded"><label for="tono-vibrante" class="ml-3">Energético y vibrante ("¡Disfruta con todo!")</label></div>
+                        <div class="flex items-center"><input type="checkbox" id="tono-relajado" name="tono" value="Relajado y enfocado en el bienestar" class="h-4 w-4 rounded"><label for="tono-relajado" class="ml-3">Relajado y enfocado en el bienestar ("Tu momento del día")</label></div>
+                        <div class="flex items-center"><input type="checkbox" id="tono-minimalista" name="tono" value="Directo y minimalista" class="h-4 w-4 rounded"><label for="tono-minimalista" class="ml-3">Directo y minimalista ("Bueno. Simple. Real.")</label></div>
+                    </div>
+                    <textarea name="tono-descripcion" rows="2" class="w-full p-3 border border-gray-300 rounded-md mt-3" placeholder="Describa con más detalle..."></textarea>
+                </div>
+                <div class="input-group">
+                    <label class="block text-lg mb-2">8. La Metáfora</label>
+                    <p class="text-sm text-gray-500 mb-2">Complete estas frases para ayudarnos a capturar la esencia.</p>
+                    <!-- Placeholders actualizados -->
+                    <input type="text" name="metafora-marca" class="w-full p-3 border border-gray-300 rounded-md mb-3" placeholder="Esta marca se siente como...">
+                    <input type="text" name="metafora-atleta" class="w-full p-3 border border-gray-300 rounded-md mb-3" placeholder="Si fuera un chef o un artista, sería...">
+                    <input type="text" name="metafora-banda-sonora" class="w-full p-3 border border-gray-300 rounded-md" placeholder="La banda sonora del local incluiría a...">
+                </div>
+            </div>
+
+            <!-- Fase 3: El Menú y los Ingredientes -->
+            <div id="fase3" class="form-section">
+                <h2 class="text-3xl font-bold mb-6">Fase 3: El Menú y los Ingredientes</h2>
+                <p class="text-gray-600 mb-8 -mt-4">Los productos son los héroes de la historia. Necesitamos entender su propósito y origen.</p>
+                <div class="input-group">
+                    <label for="filosofia-culinaria" class="block text-lg mb-2">9. La Filosofía Culinaria</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Cuál es el enfoque de su menú?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "100% local", "Orgánico", "Vegano", "'Zero waste'", "Enfocado en superalimentos", "Comida reconfortante (comfort food)".
+                    </p>
+                    <textarea id="filosofia-culinaria" name="filosofia-culinaria" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="productos-estrella" class="block text-lg mb-2">10. Productos Estrella (Hero Products)</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Cuáles serán los 3-5 productos icónicos por los que la marca será conocida?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "El 'Croissant de Almendras'", "El 'Café Cold Brew 24h'", "La 'Pizza de Hongos Trufados'".
+                    </p>
+                    <textarea id="productos-estrella" name="productos-estrella" rows="4" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="ingredientes-proveedores" class="block text-lg mb-2">11. Ingredientes y Proveedores</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Qué historia cuentan sus ingredientes? ¿Hay algún proveedor local que quieran destacar?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Harina 100% italiana", "Colaboramos con fincas locales para nuestros vegetales", "Mermelada artesanal hecha en casa".
+                    </p>
+                    <textarea id="ingredientes-proveedores" name="ingredientes-proveedores" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                 <div class="input-group">
+                    <label for="proceso-preparacion" class="block text-lg mb-2">12. Proceso de Preparación</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Dónde y cómo se preparan los alimentos?</p>
+                     <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Todo hecho al momento", "Horneado cada mañana", "'Grab-and-go'", "Cocina abierta al público".
+                    </p>
+                    <textarea id="proceso-preparacion" name="proceso-preparacion" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+            </div>
+
+            <!-- Fase 4: La Experiencia del Cliente -->
+            <div id="fase4" class="form-section">
+                <h2 class="text-3xl font-bold mb-6">Fase 4: La Experiencia del Cliente</h2>
+                <p class="text-gray-600 mb-8 -mt-4">El branding es cada punto de contacto, desde la puerta hasta el último sorbo.</p>
+                <div class="input-group">
+                    <label for="viaje-cliente" class="block text-lg mb-2">13. El Viaje del Cliente</label>
+                    <p class="text-sm text-gray-500 mb-2">Describa la experiencia ideal desde que alguien ve una foto en Instagram hasta que prueba el producto.</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Descubre una foto de un croissant. Entra al local y huele a mantequilla y café. Es recibido con una sonrisa. Pide fácilmente. Recibe su café en una taza de cerámica bonita. El sabor es increíble y se queda a leer un rato."
+                    </p>
+                    <textarea id="viaje-cliente" name="viaje-cliente" rows="5" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="puntos-venta" class="block text-lg mb-2">14. Puntos de Venta</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Dónde se venderá el producto?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Local físico", "Delivery propio", "Rappi/PedidosYa", "Catering para eventos", "Pop-ups en ferias".
+                    </p>
+                    <textarea id="puntos-venta" name="puntos-venta" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="packaging-unboxing" class="block text-lg mb-2">15. Packaging</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Qué sensación debe transmitir el empaque?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Ecológico y compostable", "Minimalista y funcional", "'Instagrameable'", "Premium y lujoso".
+                    </p>
+                    <textarea id="packaging-unboxing" name="packaging-unboxing" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="cinco-sentidos" class="block text-lg mb-2">16. Los 5 Sentidos (¡Clave!)</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Cómo se manifestará la marca en cada sentido?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Vista: Colores cálidos, madera, menús bien diseñados. Oído: Música jazz suave, el sonido de la máquina de espresso. Olfato: Olor a café recién molido y pan. Tacto: Servilletas gruesas. Gusto: El balance perfecto de amargo y dulce."
+                    </p>
+                    <textarea id="cinco-sentidos" name="cinco-sentidos" rows="5" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+            </div>
+
+            <!-- Fase 5: El Cliente Ideal -->
+            <div id="fase5" class="form-section">
+                <h2 class="text-3xl font-bold mb-6">Fase 5: El Cliente Ideal</h2>
+                <p class="text-gray-600 mb-8 -mt-4">No podemos atraer a todos. ¿Para quién estamos cocinando?</p>
+                <div class="input-group">
+                    <label for="perfil-demografico" class="block text-lg mb-2">17. Perfil Demográfico</label>
+                    <p class="text-sm text-gray-500 mb-2">Edad, ingresos, profesión, ubicación.</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Jóvenes profesionales y 'creativos', 25-40 años, viven o trabajan cerca, ingresos medios-altos".
+                    </p>
+                    <textarea id="perfil-demografico" name="perfil-demografico" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="perfil-psicografico" class="block text-lg mb-2">18. Perfil Psicográfico</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Qué valora esta persona? ¿Sus hobbies? ¿Qué otras marcas consume? ¿Qué le motiva?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Valora la calidad y la estética. Le gusta el diseño, el arte y viajar. Compra en marcas independientes. Le motiva descubrir 'joyas ocultas' en la ciudad. Sigue a 'foodies' en Instagram."
+                    </p>
+                    <textarea id="perfil-psicografico" name="perfil-psicografico" rows="5" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label class="block text-lg mb-2">19. Ocasión de Uso</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Para qué momento o actividad comprarían sus productos?</p>
+                    <!-- Ocasiones de uso actualizadas -->
+                    <div class="space-y-2 mt-3">
+                        <div class="flex items-center"><input type="checkbox" id="ocasion-desayuno" name="ocasion" value="Desayuno rápido de camino al trabajo" class="h-4 w-4 rounded"><label for="ocasion-desayuno" class="ml-3">Desayuno rápido (camino al trabajo)</label></div>
+                        <div class="flex items-center"><input type="checkbox" id="ocasion-post-gym" name="ocasion" value="Reunión de trabajo casual" class="h-4 w-4 rounded"><label for="ocasion-post-gym" class="ml-3">Reunión de trabajo casual</label></div>
+                        <div class="flex items-center"><input type="checkbox" id="ocasion-almuerzo" name="ocasion" value="Almuerzo ligero" class="h-4 w-4 rounded"><label for="ocasion-almuerzo" class="ml-3">Almuerzo ligero</label></div>
+                        <div class="flex items-center"><input type="checkbox" id="ocasion-snack" name="ocasion" value="Cita de café" class="h-4 w-4 rounded"><label for="ocasion-snack" class="ml-3">Cita de café / Snack de tarde</label></div>
+                        <div class="flex items-center"><input type="checkbox" id="ocasion-antojo" name="ocasion" value="Antojo dulce de fin de semana" class="h-4 w-4 rounded"><label for="ocasion-antojo" class.ml-3">Antojo dulce (fin de semana)</label></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fase 6: El Ecosistema Competitivo -->
+            <div id="fase6" class="form-section">
+                <h2 class="text-3xl font-bold mb-6">Fase 6: El Ecosistema Competitivo</h2>
+                <p class="text-gray-600 mb-8 -mt-4">Entender el paisaje local para diferenciarse.</p>
+                <div class="input-group">
+                    <label for="competencia-directa" class="block text-lg mb-2">20. Competencia Directa</label>
+                    <p class="text-sm text-gray-500 mb-2">Nombre 3-5 marcas/locales que compiten por el mismo cliente. ¿Qué hacen bien y mal?</p>
+                     <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "La panadería de la esquina", "Otra cafetería de especialidad", "Starbucks".
+                    </p>
+                    <textarea id="competencia-directa" name="competencia-directa" rows="4" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="competencia-aspiracional" class="block text-lg mb-2">21. Competencia Aspiracional</label>
+                    <p class="text-sm text-gray-500 mb-2">Nombre 1-3 marcas (de cualquier sector, locales o internacionales) que admire. ¿Qué le inspira de ellas?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "La estética de 'Blue Bottle Coffee'", "La comunidad de 'Crossfit XYZ'", "El servicio de 'Apple'".
+                    </p>
+                    <textarea id="competencia-aspiracional" name="competencia-aspiracional" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="hueco-mercado" class="block text-lg mb-2">22. El Hueco en el Mercado</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Qué necesidad o deseo del público local no está siendo satisfecho? ¿Cómo lo llenará la suya?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "No hay opciones de calidad que abran temprano", "Nadie ofrece verdaderas opciones de pastelería francesa".
+                    </p>
+                    <textarea id="hueco-mercado" name="hueco-mercado" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+            </div>
+
+            <!-- Fase 7: La Expresión Visual y Verbal -->
+            <div id="fase7" class="form-section">
+                <h2 class="text-3xl font-bold mb-6">Fase 7: La Expresión Visual y Verbal</h2>
+                <p class="text-gray-600 mb-8 -mt-4">Sentando las bases para el trabajo de diseño.</p>
+                
+                <!-- Pregunta 23 ACTUALIZADA -->
+                <div class="input-group">
+                    <label for="moodboard" class="block text-lg mb-2">23. Inspiración Visual (Mood Board)</label>
+                    <p class="text-sm text-gray-500 mb-2">Este es un paso crucial. ¿Cuál es la estética deseada? Puedes pegar un enlace aquí (Pinterest, Google Drive) o indicarme si prefieres enviarme las imágenes (.jpg, .png) por correo o WhatsApp.</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "https://pinterest.com/mi-tablero" o "Te envié una carpeta .zip al correo con 10 fotos de referencia."
+                    </p>
+                    <textarea id="moodboard" name="moodboard" rows="3" class="w-full p-3 border border-gray-300 rounded-md" placeholder="Pega tu enlace aquí o describe cómo me enviarás la inspiración..."></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="palabras-clave-visuales" class="block text-lg mb-2">24. Palabras Clave Visuales</label>
+                    <p class="text-sm text-gray-500 mb-2">Elija 5 adjetivos que deberían describir la identidad visual final.</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Fresco", "Natural", "Vibrante", "Limpio", "Artesanal", "Urbano", "Cálido", "Minimalista".
+                    </p>
+                    <input type="text" id="palabras-clave-visuales" name="palabras-clave-visuales" class="w-full p-3 border border-gray-300 rounded-md">
+                </div>
+                <div class="input-group">
+                    <label for="prohibiciones" class="block text-lg mb-2">25. Mandatos y Prohibiciones</label>
+                    <p class="text-sm text-gray-500 mb-2">¿Hay algún color, símbolo, estilo o elemento que debamos evitar a toda costa?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Nada de color marrón", "Evitar tipografías que parezcan infantiles", "No usar fotos de stock genéricas".
+                    </p>
+                    <textarea id="prohibiciones" name="prohibiciones" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+            </div>
+
             <!-- Botón de Envío -->
             <div class="mt-12 text-center">
                 <!-- 
@@ -191,5 +416,6 @@
 
 </body>
 </html>
+
 
 
