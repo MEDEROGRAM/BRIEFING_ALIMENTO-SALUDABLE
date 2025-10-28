@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título actualizado para el nuevo tipo de negocio -->
+    <title>Discovery Blueprint: Creación de Marca Gastronómica Saludable</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 
+      SCRIPTS ELIMINADOS: 
+      Ya no se necesitan html-docx-js ni FileSaver.js
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .form-section {
+            border-left: 3px solid #E5E7EB; /* Ligeramente más sutil */
+            padding-left: 1.5rem;
+            margin-bottom: 3.5rem;
+            padding-top: 1rem;
+        }
+        label {
+            font-weight: 500;
+            color: #111827;
+        }
+        textarea, input[type="text"], input[type="url"] {
+            transition: all 0.3s ease-in-out;
+            background-color: #F9FAFB;
+        }
+        textarea:focus, input[type="text"]:focus, input[type="url"]:focus {
+            border-color: #4f46e5;
+            box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+            background-color: #fff;
+        }
+        .input-group {
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto max-w-4xl p-4 sm:p-8 bg-white shadow-xl rounded-lg my-8">
+
+        <!-- Header (Se mantiene tu marca) -->
+        <header class="text-center mb-12 border-b pb-8">
+            <img src="https://i.postimg.cc/qRf76rwN/image-1.png" alt="Logo de Juan Luis Medero" class="mx-auto h-16 w-auto">
+            <div class="mt-4">
+                <p class="font-bold text-lg text-gray-800">Juan Luis Medero</p>
+                <p class="text-sm text-gray-600">Comunicador Visual</p>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-2 mt-8">Discovery Blueprint</h1>
+            <!-- Subtítulo actualizado -->
+            <p class="text-xl text-gray-600">Creación de Marca Gastronómica Saludable</p>
+            <!-- Voz actualizada a primera persona -->
+            <p class="mt-4 text-gray-500 max-w-2xl mx-auto">Este documento es el cimiento de tu marca. Tus respuestas detalladas me permitirán construir una identidad visual y verbal potente y auténtica.</p>
+        </header>
+
+        <!-- 
+            CAMBIO IMPORTANTE: 
+            ¡Tu enlace de Formspree ha sido añadido!
+        -->
+        <form id="briefing-form" action="https://formspree.io/f/xwpwlkkl" method="POST">
+
+            <!-- Fase 1: El Fundamento del Negocio -->
+            <div id="fase1" class="form-section">
+                <h2 class="text-3xl font-bold mb-6">Fase 1: El Fundamento del Negocio</h2>
+                <p class="text-gray-600 mb-8 -mt-4">Entendiendo los objetivos empresariales y el contexto del proyecto.</p>
+                
+                <div class="input-group">
+                    <label for="resumen-ejecutivo" class="block text-lg mb-2">1. El Resumen Ejecutivo</label>
+                    <p class="text-sm text-gray-500 mb-2">En no más de tres frases, ¿cuál es la gran idea detrás de este negocio?</p>
+                    <!-- Ejemplo actualizado (menos específico) y en línea nueva -->
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Somos una panadería artesanal que usa masa madre. Nuestra misión es traer el pan de 'antes' al barrio. Queremos ser el olor a pan caliente de la mañana."
+                    </p>
+                    <textarea id="resumen-ejecutivo" name="resumen-ejecutivo" rows="4" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="metricas-exito" class="block text-lg mb-2">2. Métricas de Éxito</label>
+                    <p class="text-sm text-gray-500 mb-2">Más allá de las ventas, ¿cómo se verá el éxito para esta marca dentro de un año? ¿Y en cinco años?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "Ser el local de referencia para 'el café de la mañana' en la zona", "Abrir una segunda sucursal", "Ser reconocidos por nuestra calidad en Instagram".
+                    </p>
+                    <textarea id="metricas-exito" name="metricas-exito" rows="4" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="usp" class="block text-lg mb-2">3. El Concepto Único de Venta (USP)</label>
+                    <p class="text-sm text-gray-500 mb-2">Si un cliente solo pudiera recordar una cosa sobre su marca, ¿qué debería ser?</p>
+                    <p class="text-sm text-gray-400 italic -mt-1 mb-2">
+                        Ej: "La única cafetería de especialidad que tuesta su propio grano en el local."
+                    </p>
+                    <textarea id="usp" name="usp" rows="3" class="w-full p-3 border border-gray-300 rounded-md"></textarea>
+                </div>
+            </div>
+
+            <!-- Botón de Envío -->
+            <div class="mt-12 text-center">
+                <!-- 
+                  NOTA: Este botón ahora es type="submit" 
+                  y se ha eliminado el botón de .docx
+                -->
+                <button type="submit" id="submit-button" class="bg-indigo-600 text-white font-bold py-4 px-8 rounded-lg hover:bg-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                    Enviar Respuestas
+                </button>
+                <!-- Mensaje de estado para el envío -->
+                <p id="form-status" class="text-lg mt-4"></p>
+            </div>
+        </form>
+
+        <!-- Footer (Se mantiene tu marca) -->
+        <footer class="text-center mt-16 pt-8 border-t border-gray-300">
+            <p class="font-bold text-gray-800">Juan Luis Medero - Comunicador Visual</p>
+            <p class="text-gray-600">Maracay, Aragua, Venezuela 2101</p>
+            <p class="text-gray-600">+58 412 199 2302 | Instagram: @mederogram</p>
+        </footer>
+    </div>
+
+    <!-- 
+        SCRIPT ACTUALIZADO:
+        Toda la lógica de .docx ha sido eliminada.
+        Este nuevo script maneja el envío del formulario a Formspree 
+        y muestra un mensaje de "Gracias" sin recargar la página.
+    -->
+    <script>
+        var form = document.getElementById("briefing-form");
+        var status = document.getElementById("form-status");
+        var button = document.getElementById("submit-button");
+        
+        async function handleSubmit(event) {
+            event.preventDefault();
+            var data = new FormData(event.target);
+            
+            // Cambiar el estado del botón a "Enviando..."
+            button.disabled = true;
+            button.innerText = "Enviando...";
+            button.classList.add("opacity-50", "cursor-not-allowed");
+            status.innerText = "";
+
+            fetch(event.target.action, {
+                method: form.method,
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    // Éxito
+                    status.innerText = "¡Gracias! Tus respuestas han sido enviadas con éxito.";
+                    status.className = "text-lg mt-4 text-green-600 font-medium";
+                    // Limpiamos el formulario y ocultamos el botón
+                    form.reset(); 
+                    button.style.display = 'none'; 
+                    // Opcional: Ocultar todo el formulario
+                    // form.style.display = 'none'; 
+                } else {
+                    // Error en Formspree (ej. endpoint mal configurado)
+                    response.json().then(data => {
+                        if (Object.hasOwn(data, 'errors')) {
+                            status.innerText = data["errors"].map(error => error["message"]).join(", ");
+                        } else {
+                            status.innerText = "Oops! Hubo un problema al enviar el formulario.";
+                        }
+                        status.className = "text-lg mt-4 text-red-600 font-medium";
+                        // Reactivar el botón
+                        button.disabled = false;
+                        button.innerText = "Enviar Respuestas";
+                        button.classList.remove("opacity-50", "cursor-not-allowed");
+                    })
+                }
+            }).catch(error => {
+                // Error de red
+                status.innerText = "Oops! Hubo un problema de red. Por favor, intenta de nuevo.";
+                status.className = "text-lg mt-4 text-red-600 font-medium";
+                // Reactivar el botón
+                button.disabled = false;
+                button.innerText = "Enviar Respuestas";
+                button.classList.remove("opacity-50", "cursor-not-allowed");
+            });
+        }
+        
+        form.addEventListener("submit", handleSubmit);
+    </script>
+
+</body>
+</html>
+
+
